@@ -99,7 +99,7 @@
             label = "FREECAD";
             bindings = <
                 /* 물리 1 2 3 4: ESC / Pie Menu / 통합 치수(D) / 일치 구속 */
-                &kp ESC      &kp TAB      &kp D        &kp c
+                &kp ESC      &kp TAB      &kp D        &kp C
                 /* 물리 5 6 7 8: DEL / 복사 / 붙여넣기 / 저장 */
                 &kp DELETE   &kp LG(C)    &kp LG(V)    &LG(S)
                 /* 물리 9 10 11 12: 등각(SYS) / 정면 / 상단 / 우측 */
