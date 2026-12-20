@@ -94,27 +94,28 @@
             >;
         };
 
-        // 2번: FREECAD 레이어 (3D 설계 단축키)
+        // 2번: FREECAD 레이어
         cad_layer {
             label = "FREECAD";
             bindings = <
-                /* 물리 1 2 3 4 */
-                &kp ESC   &kp LG(C)    &kp LG(V)    &kp LG(Z)
-                /* 물리 5 6 7 8 */
-                &kp DELETE    &kp LALT     &kp LCTRL    &kp LSHFT
-                /* 물리 9 10 11 12 */
-                &lt 3 KP_N0  &kp KP_N1    &kp KP_N2    &kp KP_N3 
-                
-                /* 노브 클릭 버튼 */
-                &kp LGUI    &ht_del_ent ENTER DELETE         &to 0                    &none
+                /* 물리 1 2 3 4: ESC / Pie Menu / 통합 치수(D) / 일치 구속 */
+                &kp ESC      &kp TAB      &kp D        &kp c
+                /* 물리 5 6 7 8: DEL / 복사 / 붙여넣기 / 저장 */
+                &kp DELETE   &kp LG(C)    &kp LG(V)    &LG(S)
+                /* 물리 9 10 11 12: 등각(SYS) / 정면 / 상단 / 우측 */
+                &lt 3 KP_N0  &kp KP_N1    &kp KP_N2    &kp KP_N3
+
+                /* 노브 클릭: 하단(Cmd) / 상단좌(기존 유지) / 상단우(Numpad) */
+                &kp LGUI     &ht_del_ent DELETE ENTER   &to 0    &none
             >;
 
             sensor-bindings = <
-                &inc_dec_kp PG_DN PG_UP  
-                &inc_dec_kp LEFT RIGHT        // LCTRL(Y) -> LC(Y)로 수정하여 에러 해결
-                &inc_dec_kp DOWN UP        // PG_DOWN -> PG_DN으로 수정
+                &inc_dec_kp PG_DN PG_UP  // 하단 큰 노브: 줌
+                &inc_dec_kp F13 F14      // 상단 좌측 노브: 3D 좌우 회전
+                &inc_dec_kp F15 F16      // 상단 우측 노브: 3D 상하 회전
             >;
         };
+
 
         // 3번: SYSTEM 레이어 (블루투스 제어)
         system_layer {
